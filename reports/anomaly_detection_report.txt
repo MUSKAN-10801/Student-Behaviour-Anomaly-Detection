@@ -1,0 +1,22 @@
+ANOMALY DETECTION MODEL EVALUATION
+
+GAUSSIAN NAIVE BAYES
+              precision    recall  f1-score   support
+
+      Normal       0.94      0.99      0.97      2243
+   Anomalous       0.54      0.14      0.22       157
+
+    accuracy                           0.94      2400
+   macro avg       0.74      0.57      0.59      2400
+weighted avg       0.92      0.94      0.92      2400
+
+
+ISOLATION FOREST
+              precision    recall  f1-score   support
+
+      Normal       0.94      0.93      0.94      2243
+   Anomalous       0.16      0.17      0.16       157
+
+    accuracy                           0.88      2400
+   macro avg       0.55      0.55      0.55      2400
+weighted avg       0.89      0.88      0.89      2400
